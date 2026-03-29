@@ -1,0 +1,37 @@
+{
+  "name": "italian-address-normalizer",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest --verbose"
+  },
+  "jest": {
+    "roots": ["<rootDir>/tests"]
+  },
+  "keywords": [
+    "address",
+    "geocoding",
+    "normalization",
+    "google-maps",
+    "claude-ai",
+    "xlsx",
+    "batch"
+  ],
+  "author": "Rosario Simeti",
+  "license": "ISC",
+  "description": "Batch CLI tool for normalizing Italian addresses via Google Maps Geocoding API and Claude AI",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "axios": "^1.8.1",
+    "dotenv": "^17.3.1",
+    "https-proxy-agent": "^7.0.6",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
